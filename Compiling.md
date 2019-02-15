@@ -7,6 +7,6 @@ Download and install MSP430USBDEVPACK or MSPware as it also includes the USB MCU
 
 ## Importing the code
 Go to: View -> Resurce explorer, Window with installed libraries should open. <br>
-Navigate to: Software -> MSP430Ware -> Libraries -> USB developer's package -> Example Projects -> CDC... 
+Navigate to: Software -> MSP430Ware -> Libraries -> USB developer's package -> Example Projects -> CDC... <br>
 Import the C1_LedOnOff Project (Click on the top right button 'Import to IDE') 
 
